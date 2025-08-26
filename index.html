@@ -4,8 +4,360 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>B11-A3-Living-Lab-2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+
+    <style>
+        .font-sora{
+              font-family: "Sora", sans-serif;  }
+        /* * Custom CSS for the animation */ 
+    @keyframes pulse-and-glow {
+      0%, 100% {
+        transform: scale(1);
+        text-shadow: 0 0 5px rgba(34, 197, 94, 0.4); /* Tailwind's green-500 with alpha */
+      }
+      50% {
+        transform: scale(1.05);
+        text-shadow: 0 0 20px rgba(34, 197, 94, 0.8), /* Brighter glow */
+                     0 0 30px rgba(34, 197, 94, 0.6); /* Wider glow */
+      }
+    }
+    
+    .animate-pulse-and-glow {
+      animation: pulse-and-glow 2s ease-in-out infinite;
+    }
+    </style>
+
 </head>
-<body>
+<body class="font-sora">
+    <header class="lg:px-15 bg-gradient-to-t from-orange-50 to-white ">
+       <nav class="bg-white border-b border-green-500 lg:border-0 dark:bg-gray-900 dark:border-gray-700">
+       <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+       <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse ">
+        <img src="c2-assets/logo-header.png" class="hidden sm:flex" alt="Flowbite Logo" />
+        <img src="c2-assets/logo-footer.png" class="flex sm:hidden" alt="Flowbite Logo" />
+       </a>
+     <button data-collapse-toggle="navbar-dropdown" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-green-600 rounded-lg md:hidden hover:bg-green-100 focus:outline-none focus:ring-2 focus:ring-green-200 dark:text-green-400 dark:hover:bg-green-700 dark:focus:ring-green-600" aria-controls="navbar-dropdown" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-dropdown">
+      <ul class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+       
+            
+    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 4 4 4-4"/>
+  </svg></button>
+            <!-- Dropdown menu -->
+            <div id="dropdownNavbar" class="z-10 hidden font-normal bg-white divide-y divide-gray-100 rounded-lg shadow-sm w-44 dark:bg-gray-700 dark:divide-gray-600 ">
+                <ul class="py-2 text-sm text-gray-700 dark:text-gray-400 "  aria-labelledby="dropdownLargeButton">
+                 <li>
+                  <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Product</a>
+                 </li>
+                 <li>
+                 <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Services</a>
+                 </li>
+                <li>
+                 <a href="#" class=" w-full block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Contact </a>
+                </li>
+                </ul>
+            </div>
+        </li>
+        <div class=" gap-27 flex lg:flex-row items-center">
+            <div class="flex lg:flex-row items-center gap-6">
+        <li>
+          <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Product</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Services</a>
+        </li>
+        <li>
+          <a href="#" class=" w-full block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Contact </a>
+        </li>
+            </div>
+
+       
+         <div class="flex items-center gap-15">
+            <div class="flex gap-4">
+              <i class="fas fa-search"></i>
+             <i class="fa-solid fa-cart-shopping"></i>  
+            </div>
+            <div class="navbar-end gap-4"> 
+         <a class="btn border text-black border-green-600">Login</a>
+         <a class="btn bg-green-600 text-white">Register</a>
+         </div>
+         </div>
+            
+        </div>
+        
+
+        
+      </ul>
+    </div>
+  </div>
+       </nav>
+       <section class="lg:px-19 gap mt-19  text-center ">
+           <h2 class="text-4xl font-semibold ">
+              Freshness You <span class="text-green-600 data-text:Can Count On relative animate-pulse-and-glow">Can <br>Count On</span>, Prices You’ll Love!
+           </h2>
+            <p class="text-gray-500 mt-11">
+                Shop your daily essentials at unbeatable prices. From fresh produce to pantry <br>staples, we’ve got you covered every day!
+            </p>
+            <img src="c2-assets/hero-vegetables.png" alt="" class=" mx-auto">
+
+        </section>
+
+    </header>
+    <main >
+      <section class="lg:px-15 py-15 ">
+            <h1 class="text-4xl font-semibold text-green-600 mb-12 px-5">Services</h1>
+     <div class=" flex flex-col items-center gap-10 lg:flex-row lg:justify-between">
+          <div class="card bg-base-100 w-85 text-center py-7  bg-orange-50 items-center shadow-sm ">
+            <figure class="rounded-full bg-white overflow-visible p-5 ">
+                 <img src="c2-assets/service.png" alt="">
+            </figure>
+            <div class="card-body ">
+               <h2 class=" text-xl font-semibold text-center "> 24/7 Services  </h2>
+               <p>Our services is all for you.Any problem or complain you have knock us in our Email.We are just better.</p>
+            </div>
+         </div>
+          <div class="card bg-base-100 w-85 text-center py-7  bg-orange-50 items-center shadow-sm ">
+            <figure class="rounded-full bg-white overflow-visible p-5 ">
+                 <img src="c2-assets/delivery.png" alt="">
+            </figure>
+            <div class="card-body ">
+               <h2 class=" text-xl font-semibold text-center "> Fast Delivery  </h2>
+               <p>Our delivery will fast enough and will get you foot with in 15 minutes cause we don't take services from panda.</p>
+            </div>
+          </div>
+          <div class="card bg-base-100 w-85 text-center py-7  bg-orange-50 items-center shadow-sm ">
+            <figure class="rounded-full bg-white overflow-visible p-5 ">
+                 <img src="c2-assets/healthy.png" alt="">
+            </figure>
+            <div class="card-body ">
+               <h2 class=" text-xl font-semibold text-center "> Healthy Products  </h2>
+               <p>As I said we are better cause in our team we have homelander.Who is by nature better do his task unlike superman  .</p>
+            </div>
+          </div>
+     </div>
+      </section>
+    <section class="lg:px-15 py-15 ">
+        <h1 class="text-4xl font-semibold text-green-600 mb-12 px-5">
+            Our Clients Reviews
+        </h1>
+        <div class="flex flex-col items-center gap-10 lg:flex-row lg:justify-between">
+          <figure class="snip1390">
+  <img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/331810/profile-sample3.jpg" alt="profile-sample3" class="profile" />
+  <figcaption>
+    <h2>Eleanor Crisp</h2>
+    <h4>UX Design</h4>
+    <blockquote>Tom: company is great and I really love Homelander , he is the top guy and receiving  From him is dream. </blockquote>
+  </figcaption>
+</figure>
+<figure class="snip1390 hover"><img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/331810/profile-sample5.jpg" alt="profile-sample5" class="profile" />
+  <figcaption>
+    <h2>Gordon Norman</h2>
+    <h4>Accountant</h4>
+    <blockquote>Wormwood : Everybody talk about how superman is so great but no one is talking that he is not one us. </blockquote>
+  </figcaption>
+</figure>
+<figure class="snip1390"><img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/331810/profile-sample6.jpg" alt="profile-sample6" class="profile" />
+  <figcaption>
+    <h2>Sue Shei</h2>
+    <h4>Public Relations</h4>
+    <blockquote>The superman S doesn't ever mean super power and its means Hope , how is it hope .This why I love Homelander.</blockquote>
+  </figcaption>
+</figure>
+        </div>
+    </section>
+    <section class="bg-orange-100 lg:px-15 py-15">
+        <h2  class="text-4xl font-bold text-green-600 mb-12 px-5">Popular Products</h2>
+        <div class=" w-full  lg:flex gap-6  ">
+            <div class="bg-gradient-to-t from-green-50 to-green-400 pt-12 pl-10 h-auto rounded-2xl lg:w-115">
+                <h3 class="font-semibold text-3xl text-white mb-5">30% Off</h3>
+                <p class="mb-5 pr-5"> Discover a world of treat , toys and essentials <br> handpicked for this. </p>
+                <a class="btn  text-black w-35 bg-white">Buy Now</a>
+                 <img src="c2-assets/vegetable-offer.png" alt="" class="block -mt-15 pl-23">
+
+            </div>
+            <div class="grid grid-cols-2 grid-rows-4 pt-5  p-3 lg:grid-cols-3 lg:grid-rows-3 gap-4  items-center">
+                <div class="flex gap-6 bg-white p-3 rounded-xl">
+                    <div><img src="c2-assets/onion.png" alt="" class="bg-orange-100 rounded-xl"></div>
+                    <div>
+                        <i class="fa-solid fa-star text-orange-400"></i> <small class="font-semibold">4.6</small>
+                        <h5>Onion 1 KG</h5>
+                        <h6>$39.77</h4>
+                    </div>
+                </div>
+                <div class="flex gap-6 bg-white p-3 rounded-xl">
+                    <div><img src="c2-assets/tomato.png" alt="" class="bg-orange-100 rounded-xl"></div>
+                    <div>
+                        <i class="fa-solid fa-star text-orange-400"></i> <small class="font-semibold">4.6</small>
+                        <h5>Onion 1 KG</h5>
+                        <h6>$39.77</h4>
+                    </div>
+                </div>
+                <div class="flex gap-6 bg-white p-3 rounded-xl">
+                    <div><img src="c2-assets/potato.png" alt="" class="bg-orange-100 rounded-xl"></div>
+                    <div>
+                        <i class="fa-solid fa-star text-orange-400"></i> <small class="font-semibold">4.6</small>
+                        <h5>Onion 1 KG</h5>
+                        <h6>$39.77</h4>
+                    </div>
+                </div>
+                <div class="flex gap-6 bg-white p-3 rounded-xl">
+                    <div><img src="c2-assets/tomato.png" alt="" class="bg-orange-100 rounded-xl"></div>
+                    <div>
+                        <i class="fa-solid fa-star text-orange-400"></i> <small class="font-semibold">4.6</small>
+                        <h5>Onion 1 KG</h5>
+                        <h6>$39.77</h4>
+                    </div>
+                </div>
+                <div class="flex gap-6 bg-white p-3 rounded-xl">
+                    <div><img src="c2-assets/onion.png" alt="" class="bg-orange-100 rounded-xl"></div>
+                    <div>
+                        <i class="fa-solid fa-star text-orange-400"></i> <small class="font-semibold">4.6</small>
+                        <h5>Onion 1 KG</h5>
+                        <h6>$39.77</h4>
+                    </div>
+                </div>
+                <div class="flex gap-6 bg-white p-3 rounded-xl">
+                    <div><img src="c2-assets/potato.png" alt="" class="bg-orange-100 rounded-xl"></div>
+                    <div>
+                        <i class="fa-solid fa-star text-orange-400"></i> <small class="font-semibold">4.6</small>
+                        <h5>Onion 1 KG</h5>
+                        <h6>$39.77</h4>
+                    </div>
+                </div>
+                <div class="flex gap-6 bg-white p-3 rounded-xl">
+                    <div><img src="c2-assets/potato.png" alt="" class="bg-orange-100 rounded-xl"></div>
+                    <div>
+                        <i class="fa-solid fa-star text-orange-400"></i> <small class="font-semibold">4.6</small>
+                        <h5>Onion 1 KG</h5>
+                        <h6>$39.77</h4>
+                    </div>
+                </div>
+                <div class="flex gap-6 bg-white p-3 rounded-xl">
+                    <div><img src="c2-assets/tomato.png" alt="" class="bg-orange-100 rounded-xl"></div>
+                    <div>
+                        <i class="fa-solid fa-star text-orange-400"></i> <small class="font-semibold">4.6</small>
+                        <h5>Onion 1 KG</h5>
+                        <h6>$39.77</h4>
+                    </div>
+                </div>
+                <div class="flex gap-6 bg-white p-3 rounded-xl hidden lg:flex">
+                    <div><img src="c2-assets/onion.png" alt="" class="bg-orange-100 rounded-xl"></div>
+                    <div>
+                        <i class="fa-solid fa-star text-orange-400"></i> <small class="font-semibold">4.6</small>
+                        <h5>Onion 1 KG</h5>
+                        <h6>$39.77</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section >
+    <section class="lg:px-15 py-15">
+                <h2  class="text-4xl font-bold text-green-600 mb-12 px-5">Arrival & Offers</h2>
+                <div class=" gap-4 p-4 lg:flex items-center ">
+                    
+                     <div class="bg-green-950 rounded-xl items-center gap-5 flex p-5 ">
+                        <div class="flex flex-col gap-4">
+                            <div><img src="c2-assets/dawat-logo.png" alt="" class="text-white"></div>
+                            <div><button class="bg-green-300 text-white h-12 w-50 rounded-xl ">Cook Exotic Dishes</button></div>
+                            <div><h1 class="text-2xl text-white">Up to <span class="font-bold">20% OFF</span></h1></div>
+                        </div>
+                        <div>
+                            <img src="c2-assets/dawat-mock-up.png"  >
+                        </div> 
+                      </div>
+                     
+                       <div class="bg-blue-950  rounded-xl items-center gap-5 flex lg:p-9  ">
+                        <div class="flex flex-col gap-4">
+                            <div><img src="c2-assets/india-gate-logo.png" alt="" class="text-white"></div>
+                            <div><button class="bg-blue-800 text-white h-12 w-50 rounded-xl ">World's No 1 Rice</button></div>
+                            <div><h1 class="text-2xl text-white">Up to <span class="font-bold">40% OFF</span></h1></div>
+                        </div>
+                        <div>
+                            <img src="c2-assets/india-gate-mock-up.png" >
+                        </div> 
+                      </div> 
+                    
+                </div>
+    </section>
+    </main>
+    <footer>
+        <!-- First Section: Subscription Box -->
+<section class="py-15 lg:px-15 -mb-48 z-10 relative">
+  <div class="bg-orange-50 items-center p-8 gap-6 rounded-lg lg:flex w-[70%] lg:w-[80%] mx-auto">
+    <div>
+      <img src="c2-assets/vegetable-busket.png" alt="">
+    </div>
+    <div>
+      <h2 class="text-3xl font-bold text-green-500 lg:text-black">Get Grocery News!</h2>
+      <p class="mt-2">Exclusive training tips, tricks & product deals</p>
+
+      <div class="mt-4 flex flex-col gap-3">
+        <label for="email">
+          <input type="email" placeholder="Email" class="bg-white h-12 lg:w-100 rounded-md px-3">
+        </label>
+        <button class="bg-green-500 h-10 w-40 text-white rounded-lg">Subscribe</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Second Section: Green Footer -->
+<section class="bg-green-700 py-48 lg:px-15 relative z-0">
+  <div class="justify-around text-center items-center lg:flex">
+
+    <div>
+      <img src="c2-assets/logo-header.png" class="text-white filter brightness-0 invert mb-7 pl-28">
+      <p class="text-white">
+        Discover the world of trick,treat, toy and <br>
+        essentials handpicked for your furry <br> friends
+      </p>
+    </div>
+
+    <div class="mt-12">
+      <ul class="list-none grid grid-flow-row text-white gap-4">
+        <li><a href="#">Product</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="mt-20">
+      <h2 class="text-white font-semibold text-xl">Follow US</h2>
+      <!-- Instagram -->
+<div class="text-white  text-2xl">
+    <i class="fab fa-instagram"></i>
+
+<!-- YouTube -->
+<i class="fab fa-youtube"></i>
+
+<!-- Facebook -->
+<i class="fab fa-facebook"></i>
+
+<!-- LinkedIn -->
+<i class="fab fa-linkedin"></i>
+
+
+</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    </footer>
     
 </body>
 </html>
